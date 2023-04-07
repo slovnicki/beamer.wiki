@@ -1,5 +1,3 @@
-# v2 Roadmap
-
 **Disclaimer:** _This document is a work in progress and will get updates until all related issues are linked and this disclaimer is removed._
 
 Detailed Roadmap is available at [Wiki](https://github.com/slovnicki/beamer/wiki/Roadmap). This and related issues serve as a discussion point for the work being done.
