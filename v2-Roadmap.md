@@ -87,6 +87,8 @@ When we "navigate" through tabs within the application, this is not handled by `
 
 ### Storage strategies
 
+This is inspired by [bottom_navigation_riverpod](https://github.com/slovnicki/beamer/tree/master/examples/bottom_navigation_riverpod) example where `SharedPreferences` is used to store the navigation state of each `Beamer` which then preserves their states if we open the app in a different tab, rebuild the the app by typing the URL, login/logout from the app, etc. We would like to add the storage capability into Beamer directly so we can turn it on/off and access at any time. Developer should also be able to choose their own storage strategy which just needs to implement "`BeamerStorage`" inerface.
+
 ### Logging with levels
 
 It would be useful to have an internal logging solution within Beamer because developers often define their custom logging by specifying a `Beamerdelegate.routeListener`. The idea is to have internal logging with multiple levels that the developer can easily turn on and off.
