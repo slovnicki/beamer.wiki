@@ -2,7 +2,7 @@
 
 // Detailed Roadmap is available at [Wiki](https://github.com/slovnicki/beamer/wiki/v2-Roadmap). This and related issues serve as a discussion point for the work being done.
 
-If you wish to support this work, feel free to join discussions here or on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](#contributing) for more details.
+If you wish to support this work, feel free to join discussions here or on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
 
 ## TL;DR
 
@@ -32,25 +32,17 @@ Features, in no particular order:
 
 For more details, supplemental work and ideas behind v2, see specific issues or continue reading / [v2 Roadmap Wiki](https://github.com/slovnicki/beamer/wiki/v2-Roadmap).
 
-## Table of Contents
-
-- [Motivation](#motivation)
-- [Prerequisites](#prerequisites)
-- [Supplements](#supplements)
-- [Features](#features)
-- [Contributing](#contributing)
-
-## [Motivation](#motivation)
+## Motivation
 
 As we crossed 1000 likes on pub and 500 stars on GitHub, the timing feels perfect for new adventures. Big thanks to everyone who has contributed to the project!
 
 Over the past few months, I’ve had some new ideas and have been collecting various experiences from developers and companies using Beamer. Most of it will be documented in this roadmap to v2 that should bring significant improvements and some minor breaking changes. Main focus will be on additional features that should bring even more power to the developer and simultaneously remove the need for somewhat unintuitive workarounds that are currently necessary for certain routing scenarios.   
 
-## [Prerequisites](#prerequisites)
+## Prerequisites
 
 First and foremost, some issues and questions needs to be addressed and entire issue board cleaned up. Before the development of main new features start, I would like to review and cleanup the current state of the package; mostly doc comments and tests.
 
-## [Supplements](#supplements)
+## Supplements
 
 As a part of this journey, there are a couple of areas of Beamer ecosystem that should also receive care. Most directly related are examples and Beamer website at beamer.dev that should be upgraded and filled with interactive examples.
 
@@ -68,7 +60,7 @@ I plan to start a Medium series about navigation, covering topics from simple to
 
 All of the articles will be linked in the Wiki and in project's README.
 
-## [Features](#features)
+## Features
 
 In no particular order, here we list the most important things that will be worked on. Most of them are not defined fully, which will be done over time. These sections provide high level ideas around certain parts in Beamer, but most of them will be separated into several issues. When a corresponding issues is linked, the main description and ideas will be written there, but we'll keep (and update if needed) the abstract and motivation here.
 
@@ -99,7 +91,7 @@ When we "navigate" through tabs within the application, this is not handled by `
 
 It would be useful to have an internal logging solution within Beamer because developers often define their custom logging by specifying a `Beamerdelegate.routeListener`. The idea is to have internal logging with multiple levels that the developer can easily turn on and off.
 
-## [Contributing](#contributing)
+## Contributing
 
 Any helpful discussion is beneficial.
 
