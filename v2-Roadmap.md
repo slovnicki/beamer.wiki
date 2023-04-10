@@ -1,6 +1,4 @@
-**Disclaimer:** _This document is a work in progress and will get updates until all related issues are linked and this disclaimer is removed._
-
-// Detailed Roadmap is available at [Wiki](https://github.com/slovnicki/beamer/wiki/v2-Roadmap). This and related issues serve as a discussion point for the work being done.
+**Disclaimer:** _This document is a work in progress and will get updates until all issues are linked and this disclaimer is removed._
 
 If you wish to support this work, feel free to join discussions here or on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
 
@@ -21,7 +19,7 @@ Supplementals:
 - Write article series
 - Improve website
 
-Features, in no particular order:
+Features:
 
 - `BeamLocation` becomes `BeamStack`, has finer control over "route structure" and can understand "infinite pushes"
 - More power to `BeamState`; types and notifiers
@@ -30,7 +28,7 @@ Features, in no particular order:
 - Storage strategies
 - Logging with levels
 
-For more details, supplemental work and ideas behind v2, see specific issues or continue reading / [v2 Roadmap Wiki](https://github.com/slovnicki/beamer/wiki/v2-Roadmap).
+For more details, supplemental work and ideas behind v2, see specific issues or continue reading.
 
 ## Motivation
 
@@ -98,9 +96,6 @@ It would be useful to have an internal logging solution within Beamer because de
 Any helpful discussion is beneficial.
 
 If someone would like to take one of the issues on themselves, I’d be happy to assist you in anything you might need.
-
 For new ideas, please create a new issue and we could add it to this milestone or some minor release after it, depending on timing, scope and complexity.
 
-Open-source is one of the greatest things there is in software development, but contrary to popular belief, people that maintain these projects do in fact eat, drink and sleep :).
-
-If you are interested in supporting this project, you can sponsor it through https://github.com/sponsors/slovnicki or buy me some coffee at https://www.buymeacoffee.com/slovnicki.
+Open-source is one of the greatest things there is in software development, but contrary to popular belief, people that maintain these projects do in fact eat, drink and sleep :). If you are interested in supporting this project, you can sponsor it through https://github.com/sponsors/slovnicki or buy me some coffee at https://www.buymeacoffee.com/slovnicki.
