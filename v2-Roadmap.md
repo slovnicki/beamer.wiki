@@ -1,4 +1,4 @@
-**Disclaimer:** _This document is a work in progress and will get updates until all issues are linked and this disclaimer is removed._
+_This document is a work in progress and will get updates until all issues are linked and this disclaimer is removed._
 
 If you wish to support this work, feel free to join discussions here or on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
 
