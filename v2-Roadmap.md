@@ -15,7 +15,7 @@ Prerequisites:
 - Review doc comments and tests
 - Clean up and renew the issue board
 
-Supplementals:
+Supplements:
 
 - Improve and organize examples
 - Write article series
@@ -36,7 +36,7 @@ For more details, supplemental work and ideas behind v2, see specific issues or 
 
 As we crossed 1000 likes on pub and 500 stars on GitHub, the timing feels perfect for new adventures. Big thanks to everyone who has contributed to the project!
 
-Over the past few months, I’ve had some new ideas and have been collecting various experiences from developers and companies using Beamer. Most of it will be documented in this roadmap to v2 that should bring significant improvements and some minor breaking changes. Main focus will be on additional features that should bring even more power to the developer and simultaneously remove the need for somewhat unintuitive workarounds that are currently necessary for certain routing scenarios.   
+Over the past few months, We’ve had some new ideas and have been collecting various experiences from developers and companies using Beamer. Most of it will be documented in this roadmap to v2 that should bring significant improvements and some minor breaking changes. Main focus will be on additional features that should bring even more power to the developer and simultaneously remove the need for somewhat unintuitive workarounds that are currently necessary for certain routing scenarios.   
 
 ## Prerequisites
 
@@ -48,7 +48,7 @@ As a part of this journey, there are a couple of areas of Beamer ecosystem that 
 
 ### Examples
 
-Over time, we collected a lot of examples from various contributors. I would like to organize them a bit to provide some guided journey from basic to complex ones and signify which use cases they suit best. If some important examples are missing, they will be created so the flow of the "guided journey" is as fluent as possible.
+Over time, we collected a lot of examples from various contributors. We would like to organize them a bit to provide some guided journey from basic to complex ones and signify which use cases they suit best. If some important examples are missing, they will be created so the flow of the "guided journey" is as fluent as possible.
 
 ### Website
 
@@ -69,7 +69,7 @@ Depending on various factors, mostly contributors and sponsors, this may come so
 
 ### `BeamLocation` becomes `BeamStack`, has finer control over "route structure" and can understand "infinite pushes"
 
-This is something I've been thinking about for years. Most of the people think about word "location" representing a single route. This opinion is also strengthened when we see that `RouteInformation` has a property called `location`. In Beamer, `BeamLocation` was never meant to mean route, but something like "Beam World", i.e. a region in your application that is identifiable by a combination of routes and page stacks. Building a page stack was always the most important part of its functionality, so renaming it to `BeamStack` should be better. Now the opportunity of v2 makes this breaking change possible so we are going for it. Additionally, we'll add a finer control over route stack so `BeamStack` makes even more sense.
+Renaming `BeamLocation` is something I've been thinking about for years. Most of the people think about word "location" representing a single route. This opinion is also strengthened when we see that `RouteInformation` has a property called `location`. In Beamer, `BeamLocation` was never meant to mean route, but something like "Beam World", i.e. a region in your application that is identifiable by a combination of routes and page stacks. Building a page stack was always the most important part of its functionality, so renaming it to `BeamStack` should be better. Now the opportunity of v2 makes this breaking change possible so we are going for it. Additionally, we'll add a finer control over route stack so `BeamStack` makes even more sense.
 
 An interesting problem in declarative routing is being able to handle infinite pushes. If we imagine a shop application that has a product details page. From that page, we can see related products and go to their details page, and so on, inifinitely deep. A natural thing to expect is to have the URI always be `/product/:id`, but the stack of pages arbitrarily long. This is very challenging to do when we need to declare routes before runtime. There is a workaround that I found and successfully applied in some projects so I want to bring that feature into Beamer internally.
 
