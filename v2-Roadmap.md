@@ -2,7 +2,7 @@ _This document is a work in progress and will get updates until all issues are l
 
 If you wish to support this work, feel free to join discussions here or on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
 
-## TL;DR
+## Summary
 
 All of the presented changes are open for discussion either here or in their corresponding issues linked below.  
 _(some issues listed are still a placeholder and **will** be linked when created)_
