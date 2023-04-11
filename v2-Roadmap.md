@@ -27,7 +27,7 @@ Features:
 - More power to `BeamState`; types and notifiers
 - Rework `BeamGuard`
 - Tab control
-- Storage strategies
+- [Storage strategies](https://github.com/slovnicki/beamer/issues/609)
 - Logging with levels
 
 For more details, supplemental work and ideas behind v2, see specific issues or continue reading.
