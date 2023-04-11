@@ -2,7 +2,7 @@ _This document is a work in progress and will get updates until all issues are l
 
 After seeing Beamer well accepted in the community, we are pursuing some new challenges to improve the developer experience and enrich the Beamer ecosystem.
 
-If you wish to support this work, feel free to upvote and join the discussion [here](https://github.com/slovnicki/beamer/discussions/607) or on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
+If you wish to support this work, feel free to upvote and join the [Discussion](https://github.com/slovnicki/beamer/discussions/607), engage on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
 
 ## Summary
 
@@ -87,7 +87,7 @@ When we "navigate" through tabs within the application, this is not handled by `
 
 ### Storage strategies
 
-This is inspired by [bottom_navigation_riverpod](https://github.com/slovnicki/beamer/tree/master/examples/bottom_navigation_riverpod) example where `SharedPreferences` is used to store the navigation state of each `Beamer` which then preserves their states if we open the app in a different tab, rebuild the the app by typing the URL, login/logout from the app, etc. We would like to add the storage capability into Beamer directly so we can turn it on/off and access at any time. Developer should also be able to choose their own storage strategy which just needs to implement "`BeamerStorage`" inerface.
+This is inspired by [bottom_navigation_riverpod](https://github.com/slovnicki/beamer/tree/master/examples/bottom_navigation_riverpod) example where `SharedPreferences` is used to store the navigation state of each `Beamer` which then preserves their states if we open the app in a different tab, rebuild the the app by typing the URL, login/logout from the app, etc. We would like to add the storage capability into Beamer directly so we can turn it on/off and access at any time. Developer should also be able to choose their own storage strategy which just needs to implement "`BeamerStorage`" interface.
 
 ### Logging with levels
 
