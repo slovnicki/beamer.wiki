@@ -2,7 +2,7 @@ _This document is a work in progress and will get updates until all issues are l
 
 After seeing Beamer well accepted in the community, we are pursuing some new challenges to improve the developer experience and enrich the Beamer ecosystem. Thanks to everyone who contributed to the project so far and I hope to see even more of you in the future!
 
-If you wish to support this work, feel free to upvote and join the [Discussion](https://github.com/slovnicki/beamer/discussions/607), engage on any related issue, create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
+If you wish to support this work, feel free to upvote and join the [Discussion](https://github.com/slovnicki/beamer/discussions/607), engage on any related issue or at [Beamer Discord](https://discord.gg/8hDJ7tP5Mz), create new issues, open PRs or [sponsor this project](https://github.com/sponsors/slovnicki). See [Contributing](https://github.com/slovnicki/beamer/wiki/v2-Roadmap#contributing) for more details.
 
 ## Summary
 
