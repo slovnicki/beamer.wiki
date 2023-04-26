@@ -24,7 +24,7 @@ Supplements:
 Features:
 
 - [`BeamLocation` becomes `BeamStack`, has finer control over "route structure" and can understand "infinite pushes"](https://github.com/slovnicki/beamer/issues/608)
-- More power to `BeamState`; types and notifiers
+- [More power to `BeamState`; types and notifiers](https://github.com/slovnicki/beamer/issues/614)
 - Rework `BeamGuard`
 - Tab control
 - [Storage strategies](https://github.com/slovnicki/beamer/issues/609)
